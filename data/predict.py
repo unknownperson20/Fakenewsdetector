@@ -190,3 +190,5 @@ if st.button("🚀 Check News"):
             st.subheader("📊 Prediction Confidence")
             st.progress(int(confidence))
             st.write(f"Confidence: {confidence:.2f}%")
+
+
